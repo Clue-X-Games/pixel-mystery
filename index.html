@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Mystery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-wrapper">
+    <header id="hud">
+      <div class="title">PIXEL MYSTERY</div>
+      <div id="clues">Hinweise: <span id="clue-count">0</span> / <span id="clue-total">3</span></div>
+    </header>
+
+    <div id="canvas-container">
+      <!-- Die interne Auflösung ist bewusst klein, damit es echte Retro-Pixel-Art bleibt -->
+      <canvas id="gameCanvas" width="320" height="180"></canvas>
+    </div>
+
+    <footer id="controls">
+      <span>Bewegen: <b>WASD / Pfeiltasten</b></span>
+      <span>•</span>
+      <span>NPC-Ziel setzen: <b>Klick auf Boden</b></span>
+    </footer>
+  </div>
+
+  <!-- Reihenfolge wichtig: erst Pathfinding & Map, dann die Game-Logik -->
+  <script src="pathfinding.js"></script>
+  <script src="map.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
